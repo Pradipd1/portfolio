@@ -25,6 +25,36 @@
     .experience{max-width:900px;margin-left:auto}.experience-item{display:grid;grid-template-columns:180px 1fr;gap:34px;padding:28px 0;border-top:1px solid var(--line)}.experience-date{font:11px var(--mono);color:var(--muted);padding-top:5px}.experience-item h3{font:700 19px var(--display);letter-spacing:-.03em;margin:0 0 5px}.experience-org{font-size:13px;color:var(--accent);margin-bottom:12px}.experience-item p{font-size:13px;color:var(--muted);line-height:1.8;margin:0}
     .contact-panel{display:grid;grid-template-columns:1fr auto;align-items:end;gap:40px;padding:50px;background:var(--ink);color:var(--bg)}.contact-panel .section-kicker{color:#e3a18a}.contact-panel h2{font:800 clamp(40px,6vw,72px)/.98 var(--display);letter-spacing:-.075em;max-width:700px;margin:18px 0}.contact-panel p{color:color-mix(in srgb,var(--bg) 70%,transparent);max-width:490px;font-size:14px;line-height:1.8}.contact-panel .button{border-color:var(--bg);color:var(--bg);white-space:nowrap}.contact-panel .button:hover{background:var(--bg);color:var(--ink)}.contact-meta{display:flex;flex-wrap:wrap;gap:22px;margin-top:30px}.contact-meta a{font:11px var(--mono);color:color-mix(in srgb,var(--bg) 78%,transparent)}.contact-meta a:hover{color:#e3a18a}
     footer{display:flex;justify-content:space-between;gap:20px;padding:25px 0 35px;color:var(--muted);font:10px var(--mono);letter-spacing:.04em}.footer-links{display:flex;gap:20px}.footer-links a:hover{color:var(--accent)}.reveal{opacity:0;transform:translateY(18px);transition:opacity .7s ease,transform .7s ease}.reveal.visible{opacity:1;transform:none}
+
+    .project-actions{display:flex;align-items:center;gap:18px;flex-wrap:wrap;margin-top:22px}
+    .project-detail{border:0;background:transparent;color:var(--accent);padding:0;font:700 12px var(--sans);cursor:pointer;display:inline-flex;align-items:center;gap:8px}
+    .project-detail span{transition:transform .2s}.project-detail:hover span{transform:translate(3px,-3px)}
+    .awards-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+    .award-card{position:relative;display:grid;grid-template-columns:1fr auto;gap:14px;padding:28px;background:var(--paper);border:1px solid var(--line);min-height:230px;transition:transform .2s,border-color .2s}
+    .award-card:hover{transform:translateY(-4px);border-color:var(--accent)}
+    .award-year,.award-type{font:10px var(--mono);letter-spacing:.1em;color:var(--muted)}
+    .award-mark{font-size:22px;color:var(--accent)}
+    .award-card h3{font:700 20px/1.2 var(--display);letter-spacing:-.04em;margin:10px 0 7px}
+    .award-card p{font-size:13px;color:var(--muted);line-height:1.75;margin:0 0 8px}
+    .award-card .award-org{font-weight:700;color:var(--ink)}
+    .award-type{align-self:end;justify-self:end;color:var(--accent)}
+    .project-dialog{width:min(720px,calc(100% - 28px));max-height:min(85vh,780px);margin:auto;padding:0;border:1px solid var(--line);background:var(--paper);color:var(--ink);box-shadow:0 30px 100px rgba(0,0,0,.25)}
+    .project-dialog::backdrop{background:rgba(15,16,19,.68);backdrop-filter:blur(5px)}
+    .dialog-shell{padding:clamp(24px,5vw,42px);overflow:auto;max-height:85vh}
+    .dialog-top,.dialog-bottom{display:flex;justify-content:space-between;align-items:center;gap:16px}
+    .dialog-kicker,.dialog-bottom span{font:10px var(--mono);letter-spacing:.1em;color:var(--muted)}
+    .dialog-close{width:36px;height:36px;border:1px solid var(--line);background:transparent;color:var(--ink);font-size:23px;cursor:pointer}
+    .dialog-shell h2{font:800 clamp(30px,5vw,44px)/1.05 var(--display);letter-spacing:-.06em;margin:26px 0 12px}
+    .dialog-summary{font-size:15px;line-height:1.8;color:var(--muted);margin-bottom:25px}
+    .dialog-content{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+    .dialog-block h3{font:700 11px var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--accent);margin-bottom:12px}
+    .dialog-block p,.dialog-block li{font-size:13px;line-height:1.8;color:var(--muted)}
+    .dialog-block ul{padding-left:17px}
+    .dialog-stack{display:flex;gap:7px;flex-wrap:wrap}
+    .dialog-stack span{border:1px solid var(--line);padding:6px 9px;font:10px var(--mono);color:var(--muted)}
+    .dialog-bottom{border-top:1px solid var(--line);padding-top:18px;margin-top:28px}
+    .dialog-bottom a{font-size:12px;font-weight:700;color:var(--accent)}
+    @media(max-width:600px){.awards-grid{grid-template-columns:1fr}.dialog-content{grid-template-columns:1fr}.dialog-bottom{align-items:flex-start;flex-direction:column}}
     @media(max-width:800px){.hero{grid-template-columns:1fr .62fr;gap:34px;min-height:570px;padding:75px 0}.hero h1{font-size:clamp(54px,10vw,80px)}.section{padding:82px 0}.section-head{grid-template-columns:130px 1fr;gap:24px}.filters{margin-left:154px}.skills-grid{grid-template-columns:repeat(2,1fr)}.about-grid{gap:40px}.contact-panel{padding:38px;grid-template-columns:1fr}.contact-panel .button{justify-self:start}}
     @media(max-width:600px){.wrap{width:min(var(--max),calc(100% - 34px))}.nav{height:66px}.nav-links{display:none;position:absolute;top:66px;left:0;right:0;background:var(--bg);border-bottom:1px solid var(--line);padding:18px 22px 24px;flex-direction:column;align-items:flex-start;gap:18px}.nav-links.open{display:flex}.menu-toggle{display:inline-grid;place-items:center}.nav-right{gap:12px}.hero{grid-template-columns:1fr;gap:40px;padding:76px 0 66px;min-height:auto}.hero h1{font-size:clamp(58px,16vw,88px)}.hero-copy{font-size:15px}.hero-aside{justify-self:start;width:min(78%,310px)}.hero-index{margin-top:20px}.section{padding:72px 0}.section-head{grid-template-columns:1fr;gap:12px;margin-bottom:34px}.section-kicker{padding:0}.section-title{font-size:42px}.section-lead{font-size:14px}.about-grid{grid-template-columns:1fr;gap:25px}.about-copy p{font-size:15px}.fact{grid-template-columns:105px 1fr}.skills-grid{grid-template-columns:1fr}.skill-group{min-height:0}.filters{margin:0 0 22px}.project-grid{grid-template-columns:1fr}.project{min-height:285px;padding:24px}.experience-item{grid-template-columns:1fr;gap:9px;padding:23px 0}.experience-date{padding:0}.contact-panel{padding:30px 24px}.contact-panel h2{font-size:48px}.contact-meta{gap:14px;flex-direction:column}footer{flex-direction:column}.footer-links{flex-wrap:wrap}}
     @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.ticker-track{animation:none}.reveal{opacity:1;transform:none;transition:none}*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
@@ -36,7 +66,7 @@
       <a class="brand" href="#home">PD<span>.</span></a>
       <div class="nav-right">
         <div class="nav-links" id="nav-links">
-          <a href="#about">About</a><a href="#skills">Expertise</a><a href="#work">Work</a><a href="#experience">Experience</a><a href="#contact">Contact</a>
+          <a href="#about">About</a><a href="#skills">Expertise</a><a href="#work">Work</a><a href="#experience">Experience</a><a href="#awards">Awards</a><a href="#contact">Contact</a>
         </div>
         <div class="nav-actions">
           <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Switch to dark theme" title="Toggle theme">◐</button>
@@ -106,21 +136,21 @@
           <h3>Open Desktop AI Server</h3>
           <p>A privacy-first local AI assistant with GPU-accelerated inference, a FastAPI backend, retrieval-augmented generation, persistent memory and tool orchestration.</p>
           <div class="project-tags"><span>Python</span><span>FastAPI</span><span>llama.cpp</span><span>CUDA</span><span>RAG</span></div>
-          <a class="project-link" href="https://github.com/Pradipd1/ODS" target="_blank" rel="noopener">Explore repository ↗</a>
+          <div class="project-actions"><button class="project-detail" type="button" data-project="ods">View project details <span>↗</span></button><a class="project-link" href="https://github.com/Pradipd1/ODS" target="_blank" rel="noopener">Repository ↗</a></div>
         </article>
         <article class="project reveal" data-category="web">
           <div class="project-top"><span class="project-number">PROJECT / 02</span><span class="project-type">Full-stack platform</span></div>
           <h3>Automated Payroll & Attendance</h3>
           <p>A web platform for employee attendance and payroll workflows, including role-based access, GPS-based attendance, monthly payroll generation and analytics.</p>
           <div class="project-tags"><span>MERN</span><span>MongoDB</span><span>React</span><span>Node.js</span></div>
-          <a class="project-link" href="https://github.com/Pradipd1/Automated-Payroll-System" target="_blank" rel="noopener">Explore repository ↗</a>
+          <div class="project-actions"><button class="project-detail" type="button" data-project="payroll">View project details <span>↗</span></button><a class="project-link" href="https://github.com/Pradipd1/Automated-Payroll-System" target="_blank" rel="noopener">Repository ↗</a></div>
         </article>
         <article class="project reveal" data-category="ai">
           <div class="project-top"><span class="project-number">PROJECT / 03</span><span class="project-type">Machine learning</span></div>
           <h3>EcoCharge — Battery Prediction</h3>
           <p>A machine learning project for estimating smartphone battery usage, with a prediction pipeline and an interactive Streamlit application.</p>
           <div class="project-tags"><span>Python</span><span>scikit-learn</span><span>Random Forest</span><span>Streamlit</span></div>
-          <a class="project-link" href="https://github.com/Pradipd1/EcoCharge_Battery_Prediction" target="_blank" rel="noopener">Explore repository ↗</a>
+          <div class="project-actions"><button class="project-detail" type="button" data-project="ecocharge">View project details <span>↗</span></button><a class="project-link" href="https://github.com/Pradipd1/EcoCharge_Battery_Prediction" target="_blank" rel="noopener">Repository ↗</a></div>
         </article>
         <article class="project reveal" data-category="research">
           <div class="project-top"><span class="project-number">PROJECT / 04</span><span class="project-type">Academic research</span></div>
@@ -137,16 +167,23 @@
       <div class="experience">
         <article class="experience-item reveal"><div class="experience-date">May 2026 — Jul 2026</div><div><h3>Summer Intern — Full-Stack Development</h3><div class="experience-org">Softweb Development Pvt. Ltd. · Kathmandu, Nepal</div><p>Worked with the MERN stack on responsive web applications, REST APIs, database integration and authentication, while debugging and improving application workflows.</p></div></article>
         <article class="experience-item reveal"><div class="experience-date">Jul 2025 — Feb 2026</div><div><h3>Research Intern — Samsung PRISM</h3><div class="experience-org">Samsung R&D Institute · Remote</div><p>Contributed to an on-device predictive model integration worklet for the SmartThings ecosystem, exploring device activity data, prioritization and integration with SmartThings APIs.</p></div></article>
-        <article class="experience-item reveal"><div class="experience-date">Dec 2023</div><div><h3>COMPEX Scholarship Recipient</h3><div class="experience-org">Embassy of India, Nepal</div><p>Selected for a scholarship to pursue undergraduate engineering studies in India.</p></div></article>
+        </div>
+    </section>
+    <section class="section wrap" id="awards">
+      <div class="section-head reveal"><div class="section-kicker">05 / Recognition</div><div><h2 class="section-title">Achievements &amp; Awards.</h2><p class="section-lead">Recognition and learning milestones along the way.</p></div></div>
+      <div class="awards-grid">
+        <article class="award-card reveal"><span class="award-year">DEC 2023</span><div class="award-mark">✦</div><div><h3>COMPEX Scholarship Recipient</h3><p class="award-org">Embassy of India, Nepal</p><p>Selected for a scholarship to pursue undergraduate engineering studies in India at VIT, Vellore.</p></div><span class="award-type">SCHOLARSHIP</span></article>
+        <article class="award-card reveal"><span class="award-year">JUN 2025</span><div class="award-mark">↗</div><div><h3>Responsive Web Design Certification</h3><p class="award-org">Certification</p><p>Completed foundational learning in responsive web design and front-end development.</p></div><span class="award-type">CERTIFICATION</span></article>
       </div>
     </section>
     <section class="section wrap" id="contact">
       <div class="contact-panel reveal">
-        <div><div class="section-kicker">05 / Contact</div><h2>Have a good problem?<br>Let's talk.</h2><p>I'm interested in software engineering, full-stack development and applied AI opportunities. If you have a project, role or idea worth discussing, send me a message.</p><div class="contact-meta"><a href="mailto:pradipdhakal010@gmail.com">PRADIPDHAKAL010@GMAIL.COM ↗</a><a href="https://www.linkedin.com/in/pradipd1/" target="_blank" rel="noopener">LINKEDIN ↗</a><a href="https://github.com/Pradipd1" target="_blank" rel="noopener">GITHUB ↗</a></div></div>
+        <div><div class="section-kicker">05 / Contact</div><h2>Have a good problem?<br>Let's talk.</h2><p>I'm interested in software engineering, full-stack development and applied AI opportunities. If you have a project, role or idea worth discussing, send me a message.</p><div class="contact-meta"><a href="mailto:pradipdhakal010@gmail.com">PRADIPDHAKAL010@GMAIL.COM ↗</a><a href="tel:+9779816365664">+977 9816365664 ↗</a><a href="https://www.linkedin.com/in/pradipd1/" target="_blank" rel="noopener">LINKEDIN ↗</a><a href="https://github.com/Pradipd1" target="_blank" rel="noopener">GITHUB ↗</a></div></div>
         <a class="button" href="mailto:pradipdhakal010@gmail.com?subject=Hello%20Pradip">Send an email ↗</a>
       </div>
     </section>
   </main>
+  <dialog class="project-dialog" id="project-dialog" aria-labelledby="dialog-title"><div class="dialog-shell"><div class="dialog-top"><span class="dialog-kicker mono">PROJECT DETAILS</span><button class="dialog-close" id="dialog-close" type="button" aria-label="Close project details">×</button></div><h2 id="dialog-title"></h2><p class="dialog-summary" id="dialog-summary"></p><div class="dialog-content" id="dialog-content"></div><div class="dialog-bottom"><span class="mono">SELECTED PROJECT / ENGINEERING NOTES</span><a id="dialog-repo" href="#" target="_blank" rel="noopener">View source code ↗</a></div></div></dialog>
   <footer class="wrap"><span>© <span id="year">2026</span> PRADIP DHAKAL. BUILT WITH CARE.</span><div class="footer-links"><a href="#home">Back to top ↑</a><a href="https://github.com/Pradipd1" target="_blank" rel="noopener">GitHub ↗</a></div></footer>
   <script>
     const body=document.body;
@@ -169,6 +206,47 @@
     navLinks.querySelectorAll('a').forEach(link=>link.addEventListener('click',()=>{
       navLinks.classList.remove('open');menuButton.setAttribute('aria-expanded','false');menuButton.textContent='☰';
     }));
+
+    const projectDetails={
+      ods:{title:'Open Desktop AI Server',summary:'A privacy-first local AI server designed to run language models on a personal machine, with an API layer and supporting retrieval and tool workflows.',repo:'https://github.com/Pradipd1/ODS',blocks:[
+        {heading:'Engineering focus',items:['Local model inference with llama.cpp and CUDA acceleration.','FastAPI service layer for application and API access.','Retrieval-augmented generation, persistent memory and conversation handling.','Structured tool execution with validation and bounded execution paths.']},
+        {heading:'Verification & stack',text:'The project record documents 89 passing unit/API tests and 5 integration tests at v0.18.0. The emphasis is on a local-first architecture, testability and clear service boundaries.',tags:['Python','FastAPI','llama.cpp','CUDA','GGUF','RAG']}
+      ]},
+      payroll:{title:'Automated Payroll & Attendance System',summary:'A full-stack application focused on digitising employee attendance and payroll workflows, from identity and check-in to monthly payroll views.',repo:'https://github.com/Pradipd1/Automated-Payroll-System',blocks:[
+        {heading:'Product workflows',items:['Role-based access for administrator and employee workflows.','GPS-based attendance with face capture during check-in and check-out.','Work-time calculation and monthly payroll generation.','Search, filtering and analytics for operational visibility.']},
+        {heading:'Engineering focus',text:'The implementation brings together a React interface, Node/Express APIs and MongoDB persistence. The key challenge is keeping attendance events, user permissions and payroll calculations consistent across workflows.',tags:['MongoDB','Express','React','Node.js','REST APIs']}
+      ]},
+      ecocharge:{title:'EcoCharge — Battery Usage Prediction',summary:'A machine-learning application exploring smartphone battery usage prediction, combining data preparation, model comparison and an interactive interface.',repo:'https://github.com/Pradipd1/EcoCharge_Battery_Prediction',blocks:[
+        {heading:'Model workflow',items:['Prepare and clean input data for model training.','Compare regression approaches including Linear Regression, Random Forest and XGBoost.','Package the prediction workflow for use in an interactive application.','Present predictions and supporting visualisations through Streamlit.']},
+        {heading:'Engineering focus',text:'The project connects a repeatable Python ML workflow with a lightweight user interface, making model experimentation accessible beyond a notebook.',tags:['Python','Pandas','scikit-learn','Random Forest','XGBoost','Streamlit']}
+      ]}
+    };
+    const projectDialog=document.getElementById('project-dialog');
+    const dialogTitle=document.getElementById('dialog-title');
+    const dialogSummary=document.getElementById('dialog-summary');
+    const dialogContent=document.getElementById('dialog-content');
+    const dialogRepo=document.getElementById('dialog-repo');
+    document.querySelectorAll('.project-detail').forEach(button=>button.addEventListener('click',()=>{
+      const project=projectDetails[button.dataset.project];if(!project)return;
+      dialogTitle.textContent=project.title;dialogSummary.textContent=project.summary;dialogContent.replaceChildren();
+      project.blocks.forEach(block=>{
+        const section=document.createElement('section');section.className='dialog-block';
+        const heading=document.createElement('h3');heading.textContent=block.heading;section.append(heading);
+        if(block.items){const list=document.createElement('ul');block.items.forEach(item=>{const li=document.createElement('li');li.textContent=item;list.append(li)});section.append(list)}
+        if(block.text){const p=document.createElement('p');p.textContent=block.text;section.append(p)}
+        if(block.tags){const tags=document.createElement('div');tags.className='dialog-stack';block.tags.forEach(tag=>{const span=document.createElement('span');span.textContent=tag;tags.append(span)});section.append(tags)}
+        dialogContent.append(section);
+      });
+      dialogRepo.href=project.repo;projectDialog.showModal();
+    }));
+    document.getElementById('dialog-close').addEventListener('click',()=>projectDialog.close());
+    projectDialog.addEventListener('click',event=>{if(event.target===projectDialog)projectDialog.close()});
+    document.addEventListener('keydown',event=>{if(event.key==='Escape'&&projectDialog.open)projectDialog.close()});
+    const navSections=[...document.querySelectorAll('main section[id]')];
+    const navObserver=new IntersectionObserver(entries=>entries.forEach(entry=>{
+      if(entry.isIntersecting)navLinks.querySelectorAll('a').forEach(link=>link.classList.toggle('active',link.getAttribute('href')==='#'+entry.target.id));
+    }),{rootMargin:'-35% 0px -55% 0px'});
+    navSections.forEach(section=>navObserver.observe(section));
     const filterButtons=[...document.querySelectorAll('.filter')];
     const projects=[...document.querySelectorAll('.project')];
     filterButtons.forEach(button=>button.addEventListener('click',()=>{
